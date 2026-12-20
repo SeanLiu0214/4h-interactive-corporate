@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" fill="none">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" stroke="#e4d8e4" stroke-width=".7"/></pattern>
+    <radialGradient id="light"><stop stop-color="#f9f5f9"/><stop offset="1" stop-color="#f0eaf0"/></radialGradient>
+  </defs>
+  <path d="M0 0h560v330H0z" fill="url(#light)"/>
+  <path d="M0 0h560v330H0z" fill="url(#grid)"/>
+  <g stroke="#d5c3d6">
+    <circle cx="280" cy="161" r="115"/><circle cx="280" cy="161" r="145" stroke-dasharray="2 6"/>
+    <path d="M280 16v290M135 161h290" stroke-dasharray="3 6"/>
+  </g>
+  <path d="M147 223 267 90l141 104L147 223Z" stroke="#a880a5" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <g fill="#fff" stroke="#c3a7c4">
+    <circle cx="147" cy="223" r="25"/><circle cx="267" cy="90" r="25"/><circle cx="408" cy="194" r="25"/>
+  </g>
+  <g fill="#795075">
+    <circle cx="147" cy="223" r="6"/><circle cx="267" cy="90" r="6"/><circle cx="408" cy="194" r="6"/>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#50334f" text-anchor="middle">
+    <text x="147" y="267">TAIWAN</text><text x="267" y="50">KOREA</text><text x="408" y="238">JAPAN</text>
+  </g>
+</svg>

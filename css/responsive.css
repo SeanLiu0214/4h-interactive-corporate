@@ -1,0 +1,76 @@
+@media (max-width: 1100px) {
+  :root { --gutter: 36px; --section-space: 85px; }
+  .hero-visual { margin-inline: -30px -25px; }
+  .summary-card { gap: 11px; padding-inline: 18px; }
+  .summary-card .icon-tile { width: 36px; height: 36px; }
+}
+@media (max-width: 920px) {
+  :root { --header-height: 68px; --gutter: 30px; --section-space: 78px; }
+  .header-inner { flex-wrap: wrap; gap: 0; }
+  .button--header { display: none; }
+  .header-inner .menu-toggle:not([hidden]) { display: grid; }
+  .site-nav {
+    flex: 0 0 100%;
+    display: grid;
+    gap: 0;
+    margin-inline-start: 0;
+    padding: 3px 0 12px;
+  }
+  .site-nav a { padding-inline: 9px; min-height: 44px; }
+  .site-nav a[aria-current] { background: var(--color-tint); border-radius: 4px; }
+  .site-nav a[aria-current]::after { inset: 9px auto 9px 0; width: 2px; height: auto; }
+  .header-inner[data-enhanced] .site-nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    padding-inline: var(--gutter);
+    background: #fcfbfa;
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-card);
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
+  }
+  .header-inner[data-enhanced] .site-nav:not([data-open]) { display: none; }
+  .site-header:not(:has(.header-inner[data-enhanced])) { position: relative; }
+  .hero-grid { min-height: 580px; }
+  .hero h1 { font-size: clamp(40px, 5vw, 49px); }
+  .hero-copy { padding-block: 54px; }
+  .hero-visual { margin-inline: -43px -24px; }
+  .summary-card { display: block; padding: 22px 13px; }
+  .summary-card .icon-tile { margin-bottom: 10px; }
+  .summary-card h2 { font-size: 17px; }
+  .advantage-grid, .game-services, .payment-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-grid, .game-grid, .payment-intro, .contact-grid { gap: 25px; }
+}
+@media (max-width: 640px) {
+  :root { --header-height: 64px; --gutter: 21px; --section-space: 62px; }
+  .hero-grid, .about-grid, .game-grid, .payment-intro, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { padding-block: 49px 0; }
+  .hero h1 { font-size: clamp(34px, 8.6vw, 38px); margin-top: 16px; }
+  .hero-tagline { margin-top: 17px; }
+  .hero-description { margin-top: 12px; }
+  .hero .button-group { margin-top: 22px; }
+  .hero-visual { width: min(100% + 18px, 480px); margin: 1px auto 3px; justify-self: center; }
+  .hero { background-image: radial-gradient(ellipse at 65% 72%, #392b3a 0%, #29252b 44%, transparent 75%); }
+  .summary-grid, .payment-grid, .process-grid { grid-template-columns: minmax(0, 1fr); }
+  .summary-card, .summary-card:first-child, .summary-card:last-child { display: flex; gap: 13px; padding: 18px 0; }
+  .summary-card + .summary-card { border-left: 0; border-top: 1px solid var(--color-border); }
+  .summary-card .icon-tile { margin: 0; }
+  .advantage-grid, .game-services, .payment-grid { gap: 12px; margin-top: 28px; }
+  .card { padding: 17px; }
+  .advantage-card h3, .game-card h3 { font-size: 17px; }
+  .process { margin-top: 32px; }
+  .process-grid { gap: 18px; }
+  .process-grid li { padding: 0 0 0 15px; border-left: 1px solid #dfd1e0; }
+  .step-label { margin-bottom: 5px; }
+  .step-label::after { display: none; }
+  .section-copy h2 { margin-bottom: 14px; }
+  .contact-panel { margin-top: 3px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 13px; }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+  .footer-nav { grid-template-columns: max-content; }
+}
+@media (max-width: 360px) {
+  :root { --gutter: 17px; }
+  .advantage-grid { grid-template-columns: minmax(0, 1fr); }
+  .button { gap: 7px; padding-inline: 11px; }
+}

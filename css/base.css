@@ -1,0 +1,30 @@
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + 14px); }
+body {
+  margin: 0;
+  background: var(--color-white);
+  color: var(--color-text);
+  font: 400 16px/1.8 var(--font-zh);
+  -webkit-font-smoothing: antialiased;
+}
+:lang(ko) { font-family: var(--font-ko); }
+:lang(en) { font-family: var(--font-en); }
+h1, h2, h3, h4, p, figure { margin: 0; }
+h1, h2, h3, h4 { line-height: 1.32; }
+a { color: inherit; text-decoration: none; }
+button { color: inherit; font: inherit; }
+img { display: block; width: 100%; height: auto; }
+:focus-visible { outline: 2px solid #a777a1; outline-offset: 4px; }
+main:focus { outline: none; }
+#home { scroll-margin-top: -14px; }
+.icon {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

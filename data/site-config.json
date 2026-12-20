@@ -1,0 +1,16 @@
+{
+  "brand": {
+    "english": "4H Interactive",
+    "korean": "포에이치인터랙티브"
+  },
+  "contact": {
+    "team": "Business Development Team",
+    "email": "bd@4hin.com",
+    "channel": "email"
+  },
+  "i18n": {
+    "defaultLocale": "zh-Hant",
+    "availableLocales": ["zh-Hant"],
+    "plannedPaths": { "en": "/en/", "ko": "/ko/" }
+  }
+}

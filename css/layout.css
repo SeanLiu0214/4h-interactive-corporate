@@ -1,0 +1,63 @@
+.container {
+  margin-inline: auto;
+  width: min(var(--container-width), calc(100% - 2 * var(--gutter)));
+}
+.section { padding-block: var(--section-space); }
+.section--warm { background-color: var(--color-background); }
+.section--dark { background-color: var(--color-dark); color: var(--color-white); }
+.site-header {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  background: #fcfbfa;
+  border-bottom: 1px solid var(--color-border);
+}
+.header-inner {
+  min-height: calc(var(--header-height) - 1px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(18px, 3vw, 46px);
+}
+.site-nav {
+  display: flex;
+  align-items: stretch;
+  align-self: stretch;
+  gap: clamp(18px, 2.2vw, 34px);
+  margin-inline-start: auto;
+}
+.hero {
+  background: var(--color-dark);
+  background-image: radial-gradient(ellipse at 77% 43%, #392b3a 0%, #29252b 40%, transparent 72%);
+  color: var(--color-white);
+  overflow: clip;
+}
+.hero-grid {
+  min-height: 662px;
+  display: grid;
+  grid-template-columns: 51fr 49fr;
+  align-items: center;
+  isolation: isolate;
+}
+.hero-copy { padding-block: 72px 78px; position: relative; z-index: 1; }
+.hero-visual { margin-inline: -35px -48px; }
+.service-summary { background: var(--color-white); border-bottom: 1px solid var(--color-border); }
+.summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.about-grid, .game-grid, .payment-intro, .contact-grid {
+  display: grid;
+  gap: clamp(32px, 6vw, 84px);
+  align-items: center;
+}
+.about-grid { grid-template-columns: 1.1fr 1fr; }
+.payment-intro { grid-template-columns: 1.25fr 1fr; }
+.game-grid { grid-template-columns: 1fr 1fr; }
+.contact-grid { grid-template-columns: 0.95fr 1.2fr; }
+.advantage-grid, .game-services, .payment-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 40px;
+}
+.advantage-grid, .game-services { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.payment-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.process-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.footer-grid { display: grid; grid-template-columns: 1.45fr 1fr .8fr; gap: 32px; }

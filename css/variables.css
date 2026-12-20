@@ -1,0 +1,25 @@
+:root {
+  --color-primary: #795075;
+  --color-primary-dark: #50334f;
+  --color-dark: #242426;
+  --color-dark-alt: #38383c;
+  --color-background: #f7f6f3;
+  --color-white: #fff;
+  --color-text: #262629;
+  --color-text-secondary: #66666f;
+  --color-border: #e5e3e6;
+  --color-tint: #f2edf3;
+  --color-light-accent: #d5b4d0;
+  --color-dark-secondary: #d0cbd1;
+  --font-en: "Inter", sans-serif;
+  --font-zh: "Inter", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
+  --font-ko: "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+  --container-width: 1240px;
+  --gutter: clamp(40px, 6vw, 90px);
+  --header-height: 78px;
+  --section-space: 104px;
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --shadow-card: 0 10px 26px rgb(36 36 38 / 5%);
+  --transition-base: 250ms ease;
+}

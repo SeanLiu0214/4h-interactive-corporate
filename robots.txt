@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# 正式網域確認後，在此加入 Sitemap 的 HTTPS 絕對網址。
