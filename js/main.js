@@ -4,4 +4,5 @@ import { initAnimations } from "./animations.js";
 initNavigation();
 initAnimations();
 
-document.querySelector("#copyright-year").textContent = new Date().getFullYear();
+const copyrightYear = document.querySelector("#copyright-year");
+copyrightYear.textContent = Math.max(Number(copyrightYear.textContent), new Date().getFullYear());
