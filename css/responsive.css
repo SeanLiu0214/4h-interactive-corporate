@@ -75,6 +75,9 @@
 }
 @media (max-width: 360px) {
   :root { --gutter: 17px; }
+  html[lang="zh-Hant"] .site-header .brand { font-size: 14px; gap: 5px; }
+  html[lang="zh-Hant"] .site-header .brand-mark { font-size: 24px; }
+  html[lang="zh-Hant"] .language-nav a { padding-inline: 4px; }
   .advantage-grid { grid-template-columns: minmax(0, 1fr); }
   .button { gap: 7px; padding-inline: 11px; }
 }
