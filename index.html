@@ -36,8 +36,13 @@
   <a class="skip-link" href="#main">跳至主要內容</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#home" lang="en" aria-label="4H Interactive"><span class="brand-mark">4H</span><span>Interactive</span></a>
-      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="開啟導覽選單" hidden>
+      <a class="brand" href="#home" aria-label="4H 互動"><span class="brand-mark">4H</span><span>互動</span></a>
+      <nav class="language-nav" aria-label="語言選擇">
+        <a href="./" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" aria-current="page">繁中</a>
+        <a href="en/" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a href="ko/" hreflang="ko" lang="ko" aria-label="한국어">한국어</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="開啟導覽選單" data-close-label="關閉導覽選單" hidden>
         <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#close"/></svg>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="主要導覽">

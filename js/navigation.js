@@ -3,6 +3,8 @@ export function initNavigation() {
   const inner = header.querySelector(".header-inner");
   const nav = header.querySelector("#site-nav");
   const toggle = header.querySelector(".menu-toggle");
+  const openLabel = toggle.getAttribute("aria-label");
+  const closeLabel = toggle.dataset.closeLabel;
   const links = [...nav.querySelectorAll("a")];
   const sections = links.map(link => document.querySelector(link.hash));
   const backTop = document.querySelector(".back-top");
@@ -12,7 +14,7 @@ export function initNavigation() {
 
   function setMenu(open) {
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "關閉導覽選單" : "開啟導覽選單");
+    toggle.setAttribute("aria-label", open ? closeLabel : openLabel);
     nav.toggleAttribute("data-open", open);
   }
 
@@ -69,7 +71,7 @@ export function initNavigation() {
   document.addEventListener("pointerdown", event => {
     if (!header.contains(event.target)) setMenu(false);
   });
-  window.matchMedia("(max-width: 920px)").addEventListener("change", () => setMenu(false));
+  window.matchMedia("(max-width: 1180px)").addEventListener("change", () => setMenu(false));
 
   backTop.addEventListener("click", () => focusSection(backTop));
   backTop.addEventListener("blur", updatePageState);

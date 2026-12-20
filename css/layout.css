@@ -17,13 +17,13 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: clamp(18px, 3vw, 46px);
+  gap: clamp(14px, 2vw, 30px);
 }
 .site-nav {
   display: flex;
   align-items: stretch;
   align-self: stretch;
-  gap: clamp(18px, 2.2vw, 34px);
+  gap: clamp(14px, 1.8vw, 29px);
   margin-inline-start: auto;
 }
 .hero {

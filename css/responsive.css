@@ -4,9 +4,10 @@
   .summary-card { gap: 11px; padding-inline: 18px; }
   .summary-card .icon-tile { width: 36px; height: 36px; }
 }
-@media (max-width: 920px) {
+@media (max-width: 1180px) {
   :root { --header-height: 68px; --gutter: 30px; --section-space: 78px; }
-  .header-inner { flex-wrap: wrap; gap: 0; }
+  .header-inner { flex-wrap: wrap; justify-content: flex-start; gap: 0 8px; }
+  .header-inner .language-nav { margin-inline-start: auto; }
   .button--header { display: none; }
   .header-inner .menu-toggle:not([hidden]) { display: grid; }
   .site-nav {
@@ -52,6 +53,9 @@
   .hero-visual { width: min(100% + 18px, 480px); margin: 1px auto 3px; justify-self: center; }
   .hero { background-image: radial-gradient(ellipse at 65% 72%, #392b3a 0%, #29252b 44%, transparent 75%); }
   .summary-grid, .payment-grid, .process-grid { grid-template-columns: minmax(0, 1fr); }
+  .site-header .brand { font-size: 15px; gap: 6px; }
+  .site-header .brand-mark { font-size: 26px; }
+  .header-inner { column-gap: 5px; }
   .summary-card, .summary-card:first-child, .summary-card:last-child { display: flex; gap: 13px; padding: 18px 0; }
   .summary-card + .summary-card { border-left: 0; border-top: 1px solid var(--color-border); }
   .summary-card .icon-tile { margin: 0; }
@@ -65,9 +69,9 @@
   .step-label::after { display: none; }
   .section-copy h2 { margin-bottom: 14px; }
   .contact-panel { margin-top: 3px; }
-  .footer-grid { grid-template-columns: 1fr 1fr; gap: 13px; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
   .footer-grid > div:first-child { grid-column: 1 / -1; }
-  .footer-nav { grid-template-columns: max-content; }
+  .footer-nav { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 360px) {
   :root { --gutter: 17px; }

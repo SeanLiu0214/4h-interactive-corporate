@@ -1,12 +1,14 @@
 # 4H Interactive 企業形象官網
 
-以原生 HTML、CSS 和 JavaScript 製作的一頁式繁體中文企業官網。網站呈現台灣與韓國之間的跨境商務、韓國支付方案評估與串接，以及韓國遊戲在台營運合作。企業聯絡目前使用 `bd@4hin.com` 的 Email 連結。
+以原生 HTML、CSS 和 JavaScript 製作的一頁式企業官網，提供繁體中文、英文及韓文。網站呈現台灣與韓國之間的跨境商務、韓國支付方案評估與串接，以及韓國遊戲在台營運合作。企業聯絡目前使用 `bd@4hin.com` 的 Email 連結。
 
 ## 專案結構
 
 ```text
 4h-interactive-corporate/
-├── index.html              首頁文案、各區錨點、SEO 與 Organization 資料
+├── index.html              繁體中文官網
+├── en/index.html           英文官網
+├── ko/index.html           韓文官網
 ├── css/
 │   ├── fonts.css           自託管字型宣告
 │   ├── variables.css       色彩、字型、間距、圓角與陰影
@@ -45,9 +47,9 @@ python3 -m http.server 3000 --bind 127.0.0.1
 
 ## 維護方式
 
-- **聯絡資訊**　在 `index.html` 更新聯絡區、頁尾以及 Organization 結構化資料中的 Email。同步修改 `data/site-config.json` 中的 `contact`。變更 Organization 結構化資料時，依 script 內的實際文字重新計算 `netlify.toml` 中的 CSP SHA-256 雜湊。
+- **聯絡資訊**　在 `index.html`、`en/index.html` 與 `ko/index.html` 更新聯絡區、頁尾以及 Organization 結構化資料中的 Email。同步修改 `data/site-config.json` 中的 `contact`。變更 Organization 結構化資料時，依 script 內的實際文字重新計算 `netlify.toml` 中的 CSP SHA-256 雜湊。
 - **LOGO**　將取得授權的透明背景檔案置於 `assets/logos/`。替換頁首及頁尾 `.brand-mark` 裡的暫用文字，保留 `.brand` 連結的無障礙名稱。圖檔需保留原始長寬比例，設定實際 `width` 和 `height`，並使用空的 `alt`，由連結提供品牌名稱。同步更新網站 favicon。
-- **多語系**　繁中在 `/`。英文與韓文可分別加入 `en/index.html`、`ko/index.html`，保留區段 ID、重用 CSS 與 JS，使用正確的 `lang`、在地文案與字型。加入語系目錄後同步更新 build command、正式 canonical、hreflang 與 sitemap。語系校稿及對應頁面確認後再加入切換入口。
+- **多語系**　繁中在 `/`、英文在 `/en/`、韓文在 `/ko/`。三版的主要文案直接寫在各自的 HTML，並共用 CSS、JavaScript 及主要圖像。變更服務或品牌文字時請同步更新三版。正式網域確認後，加入各版 canonical、相互對應的 hreflang 和 sitemap 網址。
 
 ## 商務洽詢表單保留規格
 
@@ -82,7 +84,7 @@ Repository 的 Pages 來源設為 GitHub Actions 後，推送至 `main` 會執�
 
 ## 功能完成清單
 
-- [x] 繁中單頁五區、桌面與行動導覽、服務摘要、六項跨境金流服務、四步合作流程、遊戲營運與合作聯絡。
+- [x] 繁中、英文、韓文的單頁五區與語言切換、桌面與行動導覽、服務摘要、六項跨境金流服務、四步合作流程、遊戲營運與合作聯絡。
 - [x] Sticky Header、區段選取狀態、平滑錨點捲動、鍵盤行動選單、減少動畫、返回頂部、自動年份。
 - [x] 靜態 HTML 文案、Open Graph 基本資料、Organization 結構化資料、favicon、robots、sitemap 檔案及安全標頭。
 - [x] Email 聯絡與表單啟用規格。公開頁面只呈現可用的 Email 聯絡管道。
@@ -90,7 +92,7 @@ Repository 的 Pages 來源設為 GitHub Actions 後，推送至 `main` 會執�
 - [x] 獨立 GitHub Repository 與 GitHub Pages 發布流程。
 - [ ] Netlify Git 連結。
 - [ ] 正式網域、Canonical、Open Graph 絕對網址與分享圖、Sitemap 絕對網址。
-- [ ] 正式表單、隱私權政策、網站使用條款。英文與韓文在第二階段實作。
+- [ ] 正式表單、隱私權政策、網站使用條款。
 
 ## 公司待確認資料
 

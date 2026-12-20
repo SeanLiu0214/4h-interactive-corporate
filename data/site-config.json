@@ -10,7 +10,15 @@
   },
   "i18n": {
     "defaultLocale": "zh-Hant",
-    "availableLocales": ["zh-Hant"],
-    "plannedPaths": { "en": "/en/", "ko": "/ko/" }
+    "availableLocales": [
+      "zh-Hant",
+      "en",
+      "ko"
+    ],
+    "paths": {
+      "zh-Hant": "/",
+      "en": "/en/",
+      "ko": "/ko/"
+    }
   }
 }

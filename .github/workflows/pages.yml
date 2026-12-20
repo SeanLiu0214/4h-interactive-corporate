@@ -30,7 +30,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p dist
-          cp -R index.html robots.txt sitemap.xml css js assets data dist/
+          cp -R index.html robots.txt sitemap.xml css js assets data en ko dist/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v5.0.1
